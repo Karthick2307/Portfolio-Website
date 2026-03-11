@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>KA Portfolio Mark</title>
+  <defs>
+    <linearGradient id="kaGradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8cd8ff" />
+      <stop offset="0.55" stop-color="#38bdf8" />
+      <stop offset="1" stop-color="#0ea5e9" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#07111d" />
+  <rect x="6" y="6" width="52" height="52" rx="15" fill="url(#kaGradient)" />
+  <path
+    d="M19 45V19h6v10.8L35.1 19H43l-11.5 12.4L43.6 45h-7.8l-8.7-9.9-2.1 2.2V45Zm28 0V19h6v26Z"
+    fill="#061e2d"
+  />
+</svg>
